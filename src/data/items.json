@@ -1,0 +1,320 @@
+[
+    {
+        "id": 1,
+        "name": "Grey Hoodie",
+        "image": "https://images1.vinted.net/t/05_0226d_wkchVQo648fShBJ2zNV6LyJw/f800/1763673382.webp?s=85ae2109775e2427c5d21e48d9b33a0809879c8b",
+        "colors": [
+            "grey"
+        ],
+        "styles": [
+            "streetwear"
+        ],
+        "type": "top",
+        "price": 4.99
+    },
+    {
+        "id": 2,
+        "name": "Grey Jeans",
+        "image": "https://images1.vinted.net/t/05_01ff7_zJTiAA1Gv5akE86fBM9G96Jn/f800/1760995700.webp?s=665030c4eb99dbab92ee24599f9dea819e054452",
+        "colors": [
+            "grey"
+        ],
+        "styles": [
+            "casual"
+        ],
+        "type": "bottom",
+        "price": 9.50
+    },
+    {
+        "id": 3,
+        "name": "White Sneakers",
+        "image": "https://images1.vinted.net/t/05_0018c_r8mkedZWUb9XS7KtgCfHcQAW/f800/1763671242.webp?s=16f86a043c2d8dc3e7631720aca8f57d3ea0768e",
+        "colors": [
+            "white"
+        ],
+        "styles": [
+            "sporty"
+        ],
+        "type": "shoes",
+        "price": 7.99
+    },
+    {
+        "id": 4,
+        "name": "Red Baseball Cap",
+        "image": "https://images1.vinted.net/t/03_012cb_VDjCW4MhgvsQWsbieQZZ9a73/f800/1759006678.webp?s=d9660fc46e54fcda916e2a4893876b78833bd1fe",
+        "colors": [
+            "red"
+        ],
+        "styles": [
+            "streetwear",
+            "casual"
+        ],
+        "type": "accessory",
+        "price": 2.50
+    },
+    {
+        "id": 5,
+        "name": "Grey Sweatpants",
+        "image": "https://images1.vinted.net/t/05_0191a_3rcGzgagpSWkNhKch8Weig6Y/f800/1763656047.webp?s=b19f570c89b940950402a7f1c128ea80eae31ad0",
+        "colors": [
+            "grey"
+        ],
+        "styles": [
+            "casual",
+            "sporty"
+        ],
+        "type": "bottom",
+        "price": 5
+    },
+    {
+        "id": 6,
+        "name": "Black Leather Jacket",
+        "image": "https://images1.vinted.net/t/01_0122a_nLewdcQ6aqU7iiforEY3mhx8/f800/1763149024.webp?s=0112c0bef4a6eca95071674accf4029062242810",
+        "colors": [
+            "black"
+        ],
+        "styles": [
+            "streetwear",
+            "biker"
+        ],
+        "type": "top",
+        "price": 24.99
+    },
+    {
+        "id": 7,
+        "name": "Green Hoodie",
+        "image": "https://images1.vinted.net/t/05_01991_oNYumSHZzhxvC99PJ2jm9oSD/f800/1763673260.webp?s=b4ee1f8e454ef208e594727f990b7d3272ca691f",
+        "colors": [
+            "green"
+        ],
+        "styles": [
+            "casual",
+            "streetwear"
+        ],
+        "type": "top",
+        "price": 5.98
+    },
+    {
+        "id": 8,
+        "name": "Brown Boots",
+        "image": "https://images1.vinted.net/t/01_009d4_jFkJtBu7M6U9eo1VdjDhHCgX/f800/1763495652.webp?s=a94048f7d181005e3686910190792c7dd53cb405",
+        "colors": [
+            "brown"
+        ],
+        "styles": [
+            "classic",
+            "casual"
+        ],
+        "type": "shoes",
+        "price": 60
+    },
+    {
+        "id": 9,
+        "name": "Denim Jacket",
+        "image": "https://images1.vinted.net/t/06_022d6_pEyg6qQoKnbTkvrMpSAP5dZZ/f800/1763643581.webp?s=6c2aa3f3bdc4b47a1131506d59276156a1e4f85b",
+        "colors": [
+            "black"
+        ],
+        "styles": [
+            "casual",
+            "streetwear"
+        ],
+        "type": "top",
+        "price": 34.99
+    },
+    {
+        "id": 10,
+        "name": "Black Skinny Jeans",
+        "image": "https://images1.vinted.net/t/01_0267d_nS65rXfTKxYhmesiBZwq4zTR/f800/1763394289.webp?s=410c135ae2fe5ec59a3b6475931cd8d7d26ec1e1",
+        "colors": [
+            "black"
+        ],
+        "styles": [
+            "streetwear",
+            "casual"
+        ],
+        "type": "bottom",
+        "price": 15.80
+    },
+    {
+        "id": 11,
+        "name": "White Oversized T-Shirt",
+        "image": "https://images1.vinted.net/t/01_0156b_2v5JWr9GKwTAVvpVnqMdfpaf/f800/1763073699.webp?s=928274d18e503bec4a408bbd3029d3adf3d0e4f6",
+        "colors": ["white"],
+        "styles": ["casual", "streetwear"],
+        "type": "top",
+        "price": 9.99
+    },
+    {
+        "id": 12,
+        "name": "Beige Chino Pants",
+        "image": "https://images1.vinted.net/t/01_01f58_YTPjXbLZRppkz6cagrkyS9L8/f800/1763155461.webp?s=c7a7e9ae5e938e0873614929d5a8128b1d187988",
+        "colors": ["beige"],
+        "styles": ["casual", "classic"],
+        "type": "bottom",
+        "price": 24.50
+    },
+    {
+        "id": 13,
+        "name": "Dark Green Cargo Pants",
+        "image": "https://images1.vinted.net/t/01_01698_pmfP2W7cr2XRUvQKQ5asBGEp/f800/1760809353.webp?s=1c7865eb63fa0c9f6091a0a2914ca6485d863420",
+        "colors": ["green"],
+        "styles": ["streetwear", "utility"],
+        "type": "bottom",
+        "price": 29.99
+    },
+    {
+        "id": 14,
+        "name": "White Running Shoes",
+        "image": "https://images1.vinted.net/t/05_00ca9_TLCB7DAmjhySALCTxUGXPzhy/f800/1763496205.webp?s=e980b4cf8cd5257327d21604ada72e77dfb7a0f8",
+        "colors": ["white"],
+        "styles": ["sporty"],
+        "type": "shoes",
+        "price": 40.00
+    },
+    {
+        "id": 15,
+        "name": "Black Combat Boots",
+        "image": "https://images1.vinted.net/t/01_01b6a_AvTEcryfG9s74p4aC8VjSTym/f800/1763294271.webp?s=083254149ea81fec99ffe2d835db3380113739ce",
+        "colors": ["black"],
+        "styles": ["streetwear", "biker"],
+        "type": "shoes",
+        "price": 58.70
+    },
+    {
+        "id": 16,
+        "name": "Red Hoodie",
+        "image": "https://images1.vinted.net/t/05_0031d_GtyWgbsAdUQnAtPuoPkhXhxF/f800/1763498664.webp?s=675d2e13e33542836216a25d5c1a076010219621",
+        "colors": ["red"],
+        "styles": ["streetwear", "casual"],
+        "type": "top",
+        "price": 19.90
+    },
+    {
+        "id": 17,
+        "name": "Blue Plaid Shirt",
+        "image": "https://images1.vinted.net/t/01_00a8a_pQ5Lu2RA6QscK26P641VzTic/f800/1756735773.webp?s=874df68b79a6b7e662305ee508fa0abc19e60dbb",
+        "colors": ["blue"],
+        "styles": ["casual", "classic"],
+        "type": "top",
+        "price": 17.30
+    },
+    {
+        "id": 18,
+        "name": "Vintage Denim Shorts",
+        "image": "https://images1.vinted.net/t/05_01bcf_nHbcZ6okfkRCV5j7icSfufnG/f800/1763664487.webp?s=c9353350ec81747acf1d9cc10f7dfb579988ba94",
+        "colors": ["blue"],
+        "styles": ["streetwear", "casual"],
+        "type": "bottom",
+        "price": 12.90
+    },
+    {
+        "id": 19,
+        "name": "Black Beanie",
+        "image": "https://images1.vinted.net/t/05_00631_niYHZpwZMAX5LLjWa84ZL4Dx/f800/1763746395.webp?s=94dd877d0982233a46c06bdce43dcdddb71ee96e",
+        "colors": ["black"],
+        "styles": ["streetwear", "casual"],
+        "type": "accessory",
+        "price": 6.50
+    },
+    {
+        "id": 20,
+        "name": "Brown Leather Belt",
+        "image": "https://images1.vinted.net/t/05_017e6_HqnsntEvb7nThGDcAyLqL8vd/f800/1763672343.webp?s=11c25c70eef9dce8cd2c421bbe6e06d3bae308c7",
+        "colors": ["brown"],
+        "styles": ["classic"],
+        "type": "accessory",
+        "price": 8.90
+    },
+    {
+        "id": 21,
+        "name": "White Tennis Polo",
+        "image": "https://images1.vinted.net/t/01_0129f_hH4BWFQjC2V8MkW41sR79nMv/f800/1760905480.webp?s=62f0cc3d6160c6c5776d57030713592631bf0301",
+        "colors": ["white"],
+        "styles": ["sporty", "classic"],
+        "type": "top",
+        "price": 14.40
+    },
+    {
+        "id": 22,
+        "name": "Gray Zip-Up Hoodie",
+        "image": "https://images1.vinted.net/t/05_01e13_J26XKv6ffES27BCTrYvmBGPx/f800/1763703063.webp?s=bff27ebe9dccc9a9b68ce8b2c7c108aed933367b",
+        "colors": ["gray"],
+        "styles": ["streetwear", "casual"],
+        "type": "top",
+        "price": 21.50
+    },
+    {
+        "id": 23,
+        "name": "Black Track Pants",
+        "image": "https://images1.vinted.net/t/05_01dda_pMzkSYwpkiutNbZY1ZURrHNd/f800/1763033160.webp?s=0687cd911c3813fd8a9a098044c732b0f2af6834",
+        "colors": ["black"],
+        "styles": ["sporty", "streetwear"],
+        "type": "bottom",
+        "price": 16.99
+    },
+    {
+        "id": 24,
+        "name": "Khaki Jacket",
+        "image": "https://images1.vinted.net/t/05_010a3_GQf4Ainuk6XGFnh8QUqrebe4/f800/1763743097.webp?s=ccb215303372936f9db430bdd68ef6a46dd08cee",
+        "colors": ["khaki"],
+        "styles": ["utility", "casual"],
+        "type": "top",
+        "price": 34.20
+    },
+    {
+        "id": 25,
+        "name": "Black loafers",
+        "image": "https://images1.vinted.net/t/05_007ce_LxBYdMVFVeEMUnCswziaTJPZ/f800/1762630135.webp?s=cb4ecea5c842f3dad9eeab688c906d303b4c88a1",
+        "colors": ["black"],
+        "styles": ["classic"],
+        "type": "shoes",
+        "price": 45.00
+    },
+    {
+        "id": 26,
+        "name": "White Bucket Hat",
+        "image": "https://images1.vinted.net/t/04_00d6f_6e6GeaZgyAV6bFVarQ6Bvb99/f800/1756467466.webp?s=902fbe94867eb81d42ecf5179af785f2e10afe35",
+        "colors": ["white"],
+        "styles": ["streetwear", "casual"],
+        "type": "accessory",
+        "price": 7.20
+    },
+    {
+        "id": 27,
+        "name": "Black Turtleneck Sweater",
+        "image": "https://images1.vinted.net/t/05_000ff_jNCmpRiLsmCaxwfwDioxAm9F/f800/1762877298.webp?s=b81328b664cd6d20fe98de9b48ebf7b66a6651f3",
+        "colors": ["black"],
+        "styles": ["classic", "streetwear"],
+        "type": "top",
+        "price": 22.70
+    },
+    {
+        "id": 28,
+        "name": "Brown Winter Coat",
+        "image": "https://images1.vinted.net/t/04_001b4_RgoW5ge2NdVnQBWPRCFrCMjK/f800/1738686232.webp?s=1a848807ac97131dc209d3afe93cc6e6166f0978",
+        "colors": ["brown"],
+        "styles": ["classic", "casual"],
+        "type": "top",
+        "price": 55.90
+    },
+    {
+        "id": 29,
+        "name": "Navy Blue Suit Pants",
+        "image": "https://images1.vinted.net/t/01_010b7_h4JLFhMDvrt1SK6EnHEwwMUq/f800/1762868961.webp?s=3b405e856d59c78cbbdb4b162f7771033eedcc27",
+        "colors": ["blue"],
+        "styles": ["classic"],
+        "type": "bottom",
+        "price": 28.40
+    },
+    {
+        "id": 30,
+        "name": "Olive Green Bomber Jacket",
+        "image": "https://images1.vinted.net/t/06_02662_AbzBxgT73JKqEBfcEr1GCasN/f800/1763309107.webp?s=e0fbce7f9fff2e34d4d9126746300b8139c64ba4",
+        "colors": ["green"],
+        "styles": ["streetwear", "utility"],
+        "type": "top",
+        "price": 39.99
+    }
+
+]
